@@ -1,0 +1,14 @@
+{
+"name": "tone-it",
+"version": "1.0.0",
+"private": true,
+"scripts": {
+"dev": "netlify dev",
+"build": "echo 'Static site — nothing to build'",
+"start": "serve public"
+},
+"devDependencies": {
+"netlify-cli": "^17.36.1",
+"serve": "^14.2.3"
+}
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tone It</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="container header">
+<div class="brand">
+<div class="logo">TI</div>
+<h1>Tone It</h1>
+</div>
+<p class="tag">Rewrite. Polish. Perfect.</p>
+</header>
+
+
+<main class="container">
+<section class="panel input-panel">
+<label for="input" class="label">Your text</label>
+<textarea id="input" class="textarea" placeholder="Paste or write your text here..."></textarea>
+<div class="toolbar">
+<div class="btn-row" role="group" aria-label="Tone options">
+<button class="btn tone-btn tone-formal" data-tone="formal" aria-pressed="false">Formal</button>
+<button class="btn tone-btn tone-balanced" data-tone="balanced" aria-pressed="true">Balanced</button>
+<button class="btn tone-btn tone-informal" data-tone="informal" aria-pressed="false">Informal</button>
+</div>
+<button id="rewrite" class="btn primary" title="Rewrite with selected tone">Rewrite</button>
+</div>
+<p class="hint">Tip: Select a tone, then click <strong>Rewrite</strong>. We’ll also correct grammar and improve expression.</p>
+</section>
+
+
+<section class="panel output-panel">
+<div class="output-head">
+<h2 class="output-title">Output</h2>
+<div class="output-actions">
+<span id="status" class="status" aria-live="polite"></span>
+<button id="copy" class="btn ghost" title="Copy result to clipboard">Copy</button>
+</div>
+</div>
+<div id="output" class="output"></div>
+</section>
+</main>
+
+
+<footer class="container footer">
+<small>© <span id="year"></span> Tone It. All rights reserved.</small>
+</footer>
+
+
+<script src="/script.js" type="module"></script>
+</body>
+</html>

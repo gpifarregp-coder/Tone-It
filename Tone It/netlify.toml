@@ -1,0 +1,16 @@
+[build]
+publish = "public"
+functions = "functions"
+
+
+[functions]
+node_bundler = "esbuild"
+external_node_modules = []
+
+
+# Optional: redirect API endpoint
+[[redirects]]
+from = "/api/rewrite"
+to = "/.netlify/functions/rewrite"
+status = 200
+force = true
